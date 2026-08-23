@@ -117,24 +117,9 @@ Build and verify launch:
 ./script/make_dmg.sh
 ```
 
-The script creates:
+## Installer & Build Output
 
-```text
-dist/SignalFusion.dmg
-~/Downloads/SignalFusion.dmg
-```
-
-## Current Installer Location
-
-```text
-/Users/ahaspremakumara/Downloads/SignalFusion.dmg
-```
-
-## Repository Location
-
-```text
-/Users/ahaspremakumara/Documents/New project/SignalFusionMac
-```
+When you run `./script/make_dmg.sh`, the installer `.dmg` is created at `dist/SignalFusion.dmg`.
 
 ## macOS Permissions
 
