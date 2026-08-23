@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+dist/dmg-stage/
+*.xcuserstate
+*.xcuserdata/
+.swiftpm/
+
+# Generated release artifacts can be rebuilt with script/make_dmg.sh.
+# Keep dist/SignalFusion.dmg only when intentionally attaching a local release.
+dist/*.dmg
+dist/*.app/
+
