@@ -18,7 +18,9 @@ It is built for the feeling of a small radio-intelligence console: your MacBook 
 - Guesses whether a signal is a router, phone hotspot, smart tag, wearable, audio device, computer, TV/media device, printer, BLE beacon, or unknown object.
 - Opens a deep stats panel when you click a device.
 - Ships with a polished macOS liquid-glass app icon.
-- Builds into a real `.app` bundle and installable `.dmg`.
+## Download
+
+📦 **[Download SignalFusion.dmg (v1.0 Release)](https://github.com/ahasnimsandu/SignalFusionMac/releases/tag/v1.0)**
 
 ## Deep Device Stats
 
